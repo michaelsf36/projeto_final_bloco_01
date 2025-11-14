@@ -1,13 +1,15 @@
 import readlinesync = require("readline-sync");
 import { colors } from "./util/Colors";
+import { LojaPet } from "./src/model/LojaPet";
 
 export function main() {
     let opcao : number;
-    
+
+
     while (true) {
 
-        console.log(colors.bg.black, colors.fg.yellow, 
-                    "*****************************************************");
+        console.log(colors.bg.blue, colors.fg.green, 
+              "*******************************************************");
         console.log("                                                     ");
         console.log("                  E-CÃO MERCE           ");
         console.log("                                                     ");
@@ -17,6 +19,7 @@ export function main() {
         console.log("            2 - PROCURAR PRODUTOS              ");
         console.log("            3 - SAIR             ");
         console.log("            4 - CONHECA NOSSO CAOMERCIO   ");
+        console.log("*****************************************************");
         console.log("                                                     ", colors.reset);
 
         console.log("Entre com a opção desejada: ");
@@ -31,6 +34,7 @@ export function main() {
         switch (opcao){
             case 1:
                 console.log("\n\n Comprar");
+             
 
                 break;
             case 2:
